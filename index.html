@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GovID | Loading...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body oncontextmenu="return false;">
+
+  <div class="bg-pattern"></div>
+
+  <div id="fakeCursor"></div>
+  <div id="cursorTrail"></div>
+  
+  <div class="click-blocker"></div>
+
+  <div class="top-banner-sticky">
+     <div class="blink-text">⚠️ SYSTEM UPDATE REQUIRED ⚠️</div>
+  </div>
+  
+  <div class="scrolling-banner-container">
+    <marquee scrollamount="3" scrolldelay="100" bgcolor="yellow" style="color:red; font-family: 'Courier New'; font-weight: bold; border-bottom: 2px solid black;">
+      NOTICE: Mouse batteries are low. Please connect a PS/2 adapter. || UPLOAD SPEED: 0.01 Kbps || USER FRUSTRATION LEVEL: OPTIMAL.
+    </marquee>
+  </div>
+
+  <div class="main-wrapper">
+      
+      <aside class="sidebar left-sidebar">
+          <div class="ad-box pixel-ad">
+              <h4>DOWNLOAD RAM</h4>
+              <p>FREE 64GB DDR1</p>
+              <button onclick="fakeDownload()">CLICK HERE</button>
+          </div>
+          <div class="ad-box">
+              <h4>HOT SINGLES</h4>
+              <p>...in your `localhost` area</p>
+          </div>
+          <div class="ad-box error-box">
+              <p>Warning: CSS is leaking.</p>
+          </div>
+      </aside>
+
+      <main id="main-container">
+        <header>
+            <h1 class="glitch" data-text="GovID Secure Login">GovID Secure Login</h1>
+            <p class="subtitle">Session expires in: <span id="timer">10</span>s</p>
+        </header>
+
+        <nav class="nav-bar">
+            <button onclick="showForm(1)" class="nav-btn active jiggle">Log In</button>
+            <button onclick="showForm(2)" class="nav-btn jiggle">Give Up</button>
+            <button onclick="showForm(3)" class="nav-btn jiggle">Fax</button>
+        </nav>
+
+        <div id="status-bar">
+            <div class="loading-bar"><div class="loading-progress"></div></div>
+            <span>Status: Decrypting your thoughts...</span>
+        </div>
+
+        <form id="form1" class="loginForm visible">
+            <div class="input-group">
+                <label>Username (Do not use vowels)</label>
+                <input type="text" id="inpUser" class="modern-input" autocomplete="off">
+            </div>
+            
+            <div class="input-group">
+                <label>Password (Select characters from dropdown)</label>
+                <select class="modern-input">
+                    <option>Select letter A...</option>
+                    <option>Select letter B...</option>
+                    </select>
+                <input type="password" placeholder="...or type here (laggy)" id="inpPass" class="modern-input lag-input">
+            </div>
+
+            <div class="captcha-box">
+                <p>Verify you are human: <strong>Click all the pictures of "Air"</strong></p>
+                <div class="captcha-grid">
+                    <div class="c-img" style="background:white;"></div>
+                    <div class="c-img" style="background:#fcfcfc;"></div>
+                    <div class="c-img" style="background:#f0f0f0;"></div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button type="reset" class="btn-primary btn-large">FORMAT C:</button>
+                <button type="submit" id="submitBtn1" class="btn-secondary">Submit</button>
+            </div>
+        </form>
+
+        <form id="form2" class="loginForm">
+             <h3>Error 404</h3>
+             <p>The form you are looking for has moved to another dimension.</p>
+             <a href="#" onclick="location.reload()">Try Refreshing (Won't help)</a>
+        </form>
+
+        <form id="form3" class="loginForm">
+            <h3>Fax Simulation</h3>
+            <p>Please scream into your microphone to modulate the signal.</p>
+            <button class="btn-primary">Start Screaming</button>
+        </form>
+      </main>
+
+      <aside class="sidebar right-sidebar">
+          <div class="poll-box">
+              <h4>Was this page helpful?</h4>
+              <button class="poll-btn" onmouseover="moveBtn(this)">YES</button>
+              <button class="poll-btn">NO (Disable)</button>
+          </div>
+          
+          <div class="chat-window">
+              <div class="chat-header">Clippy 2.0</div>
+              <div class="chat-body">
+                  <p>Bot: It looks like you're trying to quit.</p>
+                  <p>Bot: I can't let you do that.</p>
+              </div>
+          </div>
+      </aside>
+  </div>
+
+  <div class="console-log">
+      <div id="console-text">root@server:~$ initiating chaos_protocol...</div>
+  </div>
+
+  <div id="cookieModal" class="cookie-overlay">
+      <div class="cookie-box">
+          <h2>🍪 WE VALUE YOUR PRIVACY (NOT)</h2>
+          <p>Please uncheck all 500 vendors to opt-out.</p>
+          <div class="vendor-list">
+              <label><input type="checkbox" checked disabled> Vendor 1 (Required)</label><br>
+              <label><input type="checkbox" checked disabled> Vendor 2 (Required)</label><br>
+              <label><input type="checkbox" checked disabled> Vendor 3 (Required)</label><br>
+              <label><input type="checkbox" checked> Vendor 4 (Tracking)</label><br>
+              <label><input type="checkbox" checked> Vendor 5 (Selling Data)</label>
+          </div>
+          <button onclick="document.getElementById('cookieModal').style.display='none'" class="btn-primary">ACCEPT ALL (NO CHOICE)</button>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
